@@ -1,0 +1,7 @@
+/target
+.idea
+.venv/
+
+*.onnx
+*.gguf
+*.safetensors

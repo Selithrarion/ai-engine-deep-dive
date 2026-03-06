@@ -1,0 +1,9 @@
+[package]
+name = "training-cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+engine-core = { path = "../../crates/engine-core" }
+training-framework = { path = "../../crates/training-framework" }
+ndarray = "0.17"

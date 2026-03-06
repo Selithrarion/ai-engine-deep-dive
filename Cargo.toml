@@ -1,0 +1,22 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/engine-core",
+    "crates/inference-engine",
+    "crates/training-framework",
+    "bins/inference-cli",
+    "bins/training-cli",
+    "crates/graph-compiler",
+    "bins/trace-cli",
+    "crates/mini_cubecl",
+    "bins/mini_cubecl_cli",
+    "crates/mini_cubecl_macros",
+    "crates/mini_cubecl_ir",
+    "crates/engine-kernels",
+    "bins/engine-bench",
+    "bins/attention-bench",
+    "bins/ssm-cli"
+]
+
+[profile.release]
+debug = true

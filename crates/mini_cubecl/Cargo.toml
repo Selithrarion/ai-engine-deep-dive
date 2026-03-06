@@ -1,0 +1,11 @@
+[package]
+name = "mini_cubecl"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+mini_cubecl_ir = {path = "../mini_cubecl_ir"}
+mini_cubecl_macros = {path = "../mini_cubecl_macros"}
+wgpu = "0.20"
+bytemuck = "1.25"
+futures = "0.3"

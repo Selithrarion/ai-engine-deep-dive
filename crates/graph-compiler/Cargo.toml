@@ -1,0 +1,8 @@
+[package]
+name = "graph-compiler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+engine-core = { path = "../engine-core" }
+ndarray = "0.17"

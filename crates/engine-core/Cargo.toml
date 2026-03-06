@@ -1,0 +1,8 @@
+[package]
+name = "engine-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+half = {version =  "2.7", features = ["bytemuck"]}
+ndarray = "0.17"

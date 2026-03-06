@@ -1,0 +1,9 @@
+[package]
+name = "training-framework"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+engine-core = { path = "../engine-core" }
+ndarray = "0.17"
+ndarray-rand = "0.16"

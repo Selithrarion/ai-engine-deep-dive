@@ -1,0 +1,8 @@
+[package]
+name = "mini_cubecl_cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+mini_cubecl = { path = "../../crates/mini_cubecl" }
+pollster = "0.3"
